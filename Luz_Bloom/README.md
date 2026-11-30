@@ -5,11 +5,11 @@
 	manipulación del DOM mediante eventos en JavaScript.
 
 3- Estructura del Proyecto
-	*- index.html`: Página principal.
-	*- sobre-nosotros.html`: Sección informativa del proyecto.
-	*- styles.css`: Hojas de estilo y diseño responsivo.
-	*- script.js`: Lógica de interactividad y manejo de eventos.
-	*- assets/`: Recursos gráficos e imágenes.
+	*- index.html: Página principal.
+	*- sobre-nosotros.html: Sección informativa del proyecto.
+	*- styles.css: Hojas de estilo y diseño responsivo.
+	*- script.js: Lógica de interactividad y manejo de eventos.
+	*- assets/: Recursos gráficos e imágenes.
 
 4- Tecnologías Utilizadas
 	*- HTML5
@@ -18,4 +18,4 @@
 
 
 5-  Despliegue en 
-	Puedes ver el proyecto funcionando aquí: https://netlify.app
+	Puedes ver el proyecto funcionando aquí: https://luzbloom-7lh6.netlify.app/
