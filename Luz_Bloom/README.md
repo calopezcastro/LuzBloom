@@ -18,4 +18,4 @@
 
 
 5-  Despliegue en 
-	Puedes ver el proyecto funcionando aquí: [Enlace a Netlify pendiente]
+	Puedes ver el proyecto funcionando aquí: https://netlify.app
